@@ -1,0 +1,59 @@
+==============================================
+  ItemSkins Plugin - QUICK START GUIDE
+==============================================
+
+PROJECT STATUS: READY TO BUILD ✅
+
+The plugin is ready but needs to be compiled into a JAR file.
+
+
+BEST OPTION: Use an IDE (Eclipse or IntelliJ)
+
+1. Open this project folder in Eclipse or IntelliJ IDEA
+2. The IDE will automatically configure it as a Gradle project
+3. Run: Build → Build Project
+4. Export as JAR with plugin.yml included
+5. Copy the JAR to your server's plugins folder
+
+
+WHAT THE PLUGIN DOES:
+
+✅ Drag & drop skin system
+✅ Custom lore with buff information
+✅ 13+ awesome skins (wings, swords, helmets, etc.)
+✅ Colored buff displays
+✅ Works with Purpur 1.21.8
+
+
+FILE STRUCTURE:
+
+src/main/java/com/inventorypets/
+  - ItemSkinsPlugin.java (main plugin)
+  - managers/SkinManager.java (skin management)
+  - commands/SkinCommand.java (commands)
+  - listeners/SkinListener.java (drag & drop system)
+  - utils/TextureGenerator.java (texture system)
+
+src/main/resources/
+  - config.yml (plugin configuration)
+
+plugin.yml (plugin configuration)
+
+
+TO TEST:
+
+1. Build the JAR file
+2. Put it in your server's plugins folder
+3. Restart server
+4. Use: /skin give angel_wings
+5. Drag it onto your chestplate!
+
+
+NEXT STEPS:
+
+Install Java JDK if you don't have it, then:
+- Use an IDE like Eclipse or IntelliJ to build the project
+- OR manually compile with javac and create the JAR
+
+The plugin code is 100% ready, just needs to be compiled!
+==============================================

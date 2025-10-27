@@ -1,0 +1,60 @@
+# Item Skins Configuration
+
+# General settings
+skin-application-cooldown: 1000
+
+# Available skins
+skins:
+  jackolantern_helmet:
+    name: "Jack O' Lantern Helmet"
+    display-name: "§6Jack O' Lantern Helmet Skin"
+    material: "JACK_O_LANTERN"
+    slot: "HEAD"
+    buffs:
+      GENERIC_MAX_HEALTH: 2.0
+    lore:
+      - "§7Drag this onto a helmet to apply!"
+      - "§7Grants +2 Health when worn"
+  
+  diamond_sword_skin:
+    name: "Diamond Sword Skin"
+    display-name: "§bDiamond Sword Skin"
+    material: "DIAMOND_SWORD"
+    slot: "HAND"
+    buffs:
+      GENERIC_ATTACK_DAMAGE: 1.0
+    lore:
+      - "§7Drag this onto a sword to apply!"
+      - "§7Grants +1 Attack Damage"
+  
+  golden_chestplate_skin:
+    name: "Golden Chestplate Skin"
+    display-name: "§6Golden Chestplate Skin"
+    material: "GOLDEN_CHESTPLATE"
+    slot: "CHEST"
+    buffs:
+      GENERIC_ARMOR_TOUGHNESS: 1.0
+    lore:
+      - "§7Drag this onto a chestplate to apply!"
+      - "§7Grants +1 Armor Toughness"
+  
+  netherite_boots_skin:
+    name: "Netherite Boots Skin"
+    display-name: "§8Netherite Boots Skin"
+    material: "NETHERITE_BOOTS"
+    slot: "FEET"
+    buffs:
+      GENERIC_MOVEMENT_SPEED: 0.1
+    lore:
+      - "§7Drag this onto boots to apply!"
+      - "§7Grants +0.1 Movement Speed"
+
+# Messages
+messages:
+  skin-applied: "&aSuccessfully applied {skin} skin!"
+  skin-invalid-target: "&cThis skin can only be applied to {slot}!"
+  skin-already-applied: "&cThis item already has a skin applied!"
+  skin-given: "&aGave you {skin} skin item!"
+  skin-invalid-id: "&cInvalid skin ID! Use /skin list to see available skins"
+
+

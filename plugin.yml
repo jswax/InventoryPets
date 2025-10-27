@@ -1,0 +1,24 @@
+name: InventoryPets
+version: 1.0.0
+main: com.inventorypets.ItemSkinsPlugin
+api-version: 1.21
+author: YourName
+description: A plugin that adds inventory pet companions with buffs
+website: https://github.com/yourusername/inventorypets
+
+depend: [Purpur]
+
+commands:
+  pet:
+    description: Get pet items and manage pets
+    usage: /pet <give|list|help>
+    permission: inventorypets.use
+    aliases: [pets, inventorypet]
+
+permissions:
+  inventorypets.use:
+    description: Allows use of pet commands
+    default: true
+  inventorypets.admin:
+    description: Allows admin pet commands
+    default: op

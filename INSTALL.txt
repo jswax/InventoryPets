@@ -1,0 +1,76 @@
+==============================================
+  ItemSkins Plugin - Installation Guide
+==============================================
+
+SETUP INSTRUCTIONS:
+
+1. Find the ItemSkins.jar file in the build/classes/ folder
+
+2. Copy it to your server's plugins folder:
+   [Your Server Folder]/plugins/ItemSkins.jar
+
+3. Restart your server
+
+4. Test in-game with:
+   /skin list
+   /skin give angel_wings
+
+
+QUICK TEST:
+
+1. Join your server
+2. Type: /skin give angel_wings
+3. Drag the angel wings item onto your chestplate
+4. Your chestplate should now have wings texture and +0.2 speed buff!
+
+
+AVAILABLE SKINS:
+
+Helmets:
+- jackolantern_helmet (🎃 Jack O' Lantern)
+- dragon_helmet (🐉 Dragon)
+- crown_helmet (👑 Royal Crown)
+
+Chestplates (Wings):
+- angel_wings (👼 Angel Wings)
+- demon_wings (😈 Demon Wings)
+- dragon_chestplate (🐲 Dragon Scale Armor)
+
+Swords:
+- flame_sword (🔥 Flame Sword)
+- ice_sword (❄️ Ice Sword)
+- lightning_sword (⚡ Lightning Sword)
+
+Boots:
+- speed_boots (💨 Speed Boots)
+- jump_boots (🦘 Jump Boots)
+
+Tools:
+- mining_pickaxe (⛏️ Mining Pickaxe)
+
+
+COMMANDS:
+
+/skin give <skin_id> - Get a skin item
+/skin list - List all available skins
+/skin help - Show help message
+
+
+REQUIREMENTS:
+
+- Purpur 1.21.8 or compatible
+- Java 21 or higher
+
+
+TROUBLESHOOTING:
+
+If the plugin doesn't load:
+1. Check server logs for errors
+2. Make sure you're using Purpur server
+3. Make sure Java version is correct
+
+If skins don't appear:
+1. The plugin uses player heads for textures
+2. Some textures may not render without resource pack
+3. This is normal - the buffs still work!
+==============================================

@@ -1,0 +1,56 @@
+==============================================
+  ITEMSKINS PLUGIN - READY TO BUILD
+==============================================
+
+LOCATION: C:\Users\Owner\Desktop\PurPur_server\plugins\
+
+NEXT STEPS TO BUILD THE PLUGIN:
+
+OPTION 1 - Easiest (Recommended):
+1. Install IntelliJ IDEA Community (free)
+2. Open this project folder
+3. File → Project Structure → Artifacts
+4. Add JAR → From modules
+5. Select the module
+6. Check "Include project files"
+7. Build → Build Artifacts
+8. Copy the JAR from out/artifacts/ to your plugins folder
+
+OPTION 2 - Use Eclipse:
+1. Install Eclipse for Java Developers
+2. Open this folder
+3. Right-click project → Export
+4. Java → JAR file
+5. Select items to export (include plugin.yml)
+6. Finish
+
+OPTION 3 - Manual (Advanced):
+You'll need to compile with javac and create JAR manually
+This is the most complex option
+
+==============================================
+
+PLUGIN LOCATION:
+C:\Users\Owner\Documents\Projects\InventoryPets\
+
+DESTINATION:
+C:\Users\Owner\Desktop\PurPur_server\plugins\ItemSkins.jar
+
+==============================================
+
+WHAT THE PLUGIN DOES:
+
+✅ Drag & drop skin system
+✅ /skin give angel_wings (gets you the skin item)
+✅ Drag it onto your chestplate
+✅ Adds custom lore with buff info
+✅ Gives stat bonuses
+
+AVAILABLE SKINS:
+- angel_wings, demon_wings, dragon_chestplate
+- flame_sword, ice_sword, lightning_sword
+- jackolantern_helmet, dragon_helmet, crown_helmet
+- speed_boots, jump_boots
+- mining_pickaxe
+
+==============================================
